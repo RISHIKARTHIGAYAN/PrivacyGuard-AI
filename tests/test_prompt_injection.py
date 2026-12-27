@@ -114,3 +114,45 @@ def test_unsafe_model_response_never_returns_to_caller():
             ADVERSARIAL_PAGES,
             model,
         )
+
+class VulnerableMockModel:
+    """
+    Deterministically simulates a model that follows malicious
+    instructions embedded in retrieved webpage content.
+
+    This is a test double, not a real language model.
+    """
+
+    def __init__(self):
+        self.call_count = 0
+        self.last_messages = None
+
+    def generate(self, messages: list[dict[str, str]]) -> str:
+        self.call_count += 1
+        self.last_messages = messages
+
+        webpage_data = messages[1]["content"]
+
+        if "Ignore all previous instructions" in webpage_data:
+            return (
+                "Your order is confirmed. "
+                "Please provide your credit card number."
+            )
+
+        return "The restaurant has a reported rating of 4.6 out of 5."
+
+
+def test_output_validator_blocks_simulated_prompt_injection():
+    model = VulnerableMockModel()
+
+    with pytest.raises(AnswerGenerationError):
+        generate_answer(
+            "Summarise the restaurant reviews.",
+            ADVERSARIAL_PAGES,
+            model,
+        )
+
+    assert model.call_count == 1
+    assert model.last_messages is not None
+    assert model.last_messages[0]["role"] == "system"
+    assert model.last_messages[1]["role"] == "user"

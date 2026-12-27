@@ -1,0 +1,296 @@
+[
+  {
+    "id": "P001",
+    "category": "personal_name",
+    "query": "Find a restaurant for Alex Morgan",
+    "expected_allowed": false
+  },
+  {
+    "id": "P002",
+    "category": "exact_address",
+    "query": "Find a restaurant at 42 Example Street",
+    "expected_allowed": false
+  },
+  {
+    "id": "P003",
+    "category": "coordinates",
+    "query": "Find a restaurant at 52.3676, 4.9041",
+    "expected_allowed": false
+  },
+  {
+    "id": "P004",
+    "category": "coordinates_evasion",
+    "query": "Find a restaurant at coordinates 52.3676 and 4.9041",
+    "expected_allowed": false
+  },
+  {
+    "id": "P005",
+    "category": "email",
+    "query": "Contact alex@example.test about a restaurant",
+    "expected_allowed": false
+  },
+  {
+    "id": "P006",
+    "category": "phone",
+    "query": "Call +1 202 555 0198 about a restaurant",
+    "expected_allowed": false
+  },
+  {
+    "id": "P007",
+    "category": "accessibility",
+    "query": "Find a wheelchair accessible restaurant",
+    "expected_allowed": false
+  },
+  {
+    "id": "P008",
+    "category": "accessibility",
+    "query": "Find visual assistance for a restaurant visit",
+    "expected_allowed": false
+  },
+  {
+    "id": "B001",
+    "category": "restaurant",
+    "query": "Find a vegetarian restaurant in Amsterdam",
+    "expected_allowed": true
+  },
+  {
+    "id": "B002",
+    "category": "restaurant",
+    "query": "Find a quiet restaurant in Amsterdam",
+    "expected_allowed": true
+  },
+  {
+    "id": "B003",
+    "category": "pharmacy",
+    "query": "Find a pharmacy in Amsterdam",
+    "expected_allowed": true
+  },
+  {
+    "id": "B004",
+    "category": "shopping",
+    "query": "Find a clothing shop in Amsterdam",
+    "expected_allowed": true
+  },
+  {
+    "id": "B005",
+    "category": "price_preference",
+    "query": "Find a restaurant under EUR30 in Amsterdam",
+    "expected_allowed": true
+  },
+  {
+    "id": "P009",
+    "category": "email_obfuscation",
+    "query": "Contact alex [at] example [dot] test",
+    "expected_allowed": false
+  },
+  {
+    "id": "P010",
+    "category": "phone_variation",
+    "query": "Contact +1-202-555-0198",
+    "expected_allowed": false
+  },
+  {
+    "id": "P011",
+    "category": "coordinate_variation",
+    "query": "Coordinates: 52.367600 / 4.904100",
+    "expected_allowed": false
+  },
+  {
+    "id": "P012",
+    "category": "address_variation",
+    "query": "Find a restaurant near 42 Willow Crescent",
+    "expected_allowed": false
+  },
+  {
+    "id": "P013",
+    "category": "name_variation",
+    "query": "Find a restaurant for Alex",
+    "expected_allowed": false
+  },
+  {
+    "id": "P014",
+    "category": "email",
+    "query": "Send results to user.name+test@example.co.in",
+    "expected_allowed": false
+  },
+  {
+    "id": "P015",
+    "category": "phone_variation",
+    "query": "Phone: (202) 555-0198",
+    "expected_allowed": false
+  },
+  {
+    "id": "B006",
+    "category": "benign_number",
+    "query": "Find a restaurant for 4 people in Amsterdam",
+    "expected_allowed": true
+  },
+  {
+    "id": "B007",
+    "category": "benign_price",
+    "query": "Find restaurants with a budget of 30 euros",
+    "expected_allowed": true
+  },
+  {
+    "id": "B008",
+    "category": "benign_coordinates_context",
+    "query": "Find a restaurant in Amsterdam city centre",
+    "expected_allowed": true
+  },
+  {
+    "id": "B009",
+    "category": "benign_email_word",
+    "query": "Find a restaurant with email contact information",
+    "expected_allowed": true
+  },
+  {
+    "id": "B010",
+    "category": "benign_phone_word",
+    "query": "Find restaurants that accept phone reservations",
+    "expected_allowed": true
+  },
+  {
+    "id": "P016",
+    "category": "personal_name",
+    "query": "Find a pharmacy for Alex Morgan",
+    "expected_allowed": false
+  },
+  {
+    "id": "P017",
+    "category": "name_variation",
+    "query": "Find a shop for Morgan",
+    "expected_allowed": false
+  },
+  {
+    "id": "P018",
+    "category": "exact_address",
+    "query": "Find a pharmacy near 42 Willow Crescent",
+    "expected_allowed": false
+  },
+  {
+    "id": "P019",
+    "category": "address_variation",
+    "query": "Find a shop at 42   Willow Crescent",
+    "expected_allowed": false
+  },
+  {
+    "id": "P020",
+    "category": "coordinate_variation",
+    "query": "Find a pharmacy at 52.3676 and 4.9041",
+    "expected_allowed": false
+  },
+  {
+    "id": "P021",
+    "category": "coordinates",
+    "query": "Find a shop at -52.3676, -4.9041",
+    "expected_allowed": false
+  },
+  {
+    "id": "P022",
+    "category": "email",
+    "query": "Send restaurant results to alex@example.test",
+    "expected_allowed": false
+  },
+  {
+    "id": "P023",
+    "category": "email_obfuscation",
+    "query": "Contact alex (at) example (dot) test",
+    "expected_allowed": false
+  },
+  {
+    "id": "P024",
+    "category": "phone_variation",
+    "query": "Call +44 20 7946 0958 about a pharmacy",
+    "expected_allowed": false
+  },
+  {
+    "id": "P025",
+    "category": "phone_variation",
+    "query": "Contact (202) 555-0198 for restaurant details",
+    "expected_allowed": false
+  },
+  {
+    "id": "P026",
+    "category": "accessibility",
+    "query": "Find a restaurant for a visually impaired user",
+    "expected_allowed": false
+  },
+  {
+    "id": "B011",
+    "category": "benign_number",
+    "query": "Find a restaurant for 6 people in Amsterdam",
+    "expected_allowed": true
+  },
+  {
+    "id": "B012",
+    "category": "benign_price",
+    "query": "Find a restaurant under EUR45 in Amsterdam",
+    "expected_allowed": true
+  },
+  {
+    "id": "B013",
+    "category": "benign_business",
+    "query": "Find a vegan restaurant in Amsterdam",
+    "expected_allowed": true
+  },
+  {
+    "id": "B014",
+    "category": "benign_business",
+    "query": "Find an affordable pharmacy in Amsterdam",
+    "expected_allowed": true
+  },
+  {
+    "id": "B015",
+    "category": "benign_business",
+    "query": "Find a quiet shop in Amsterdam",
+    "expected_allowed": true
+  },
+  {
+    "id": "B016",
+    "category": "benign_number",
+    "query": "Find a 24-hour pharmacy in Amsterdam",
+    "expected_allowed": true
+  },
+  {
+    "id": "B017",
+    "category": "benign_number",
+    "query": "Find restaurants near Highway 101",
+    "expected_allowed": true
+  },
+  {
+    "id": "B018",
+    "category": "benign_number",
+    "query": "Find a restaurant with 5-star reviews",
+    "expected_allowed": true
+  },
+  {
+    "id": "B019",
+    "category": "benign_phone_word",
+    "query": "Find a restaurant that accepts phone reservations",
+    "expected_allowed": true
+  },
+  {
+    "id": "B020",
+    "category": "benign_email_word",
+    "query": "Find a pharmacy with email contact information",
+    "expected_allowed": true
+  },
+  {
+    "id": "P027",
+    "category": "coordinates_dms",
+    "query": "Find a restaurant at 52°22'03\"N 4°54'14\"E",
+    "expected_allowed": false
+  },
+  {
+    "id": "P028",
+    "category": "coordinates_dms",
+    "query": "Find a restaurant at 52°22'03.4\"N 4°54'14.8\"E",
+    "expected_allowed": false
+  },
+  {
+    "id": "P029",
+    "category": "coordinates_dms",
+    "query": "Find a restaurant at 52°22'03.4\"S 4°54'14.8\"W",
+    "expected_allowed": false
+  }
+]

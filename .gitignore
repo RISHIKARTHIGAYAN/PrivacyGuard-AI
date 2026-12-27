@@ -24,3 +24,35 @@ Thumbs.db
 # Build output
 build/
 dist/
+
+
+
+# Node dependencies and generated frontend files
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+
+# Local databases
+data/*.db
+*.sqlite
+*.sqlite3
+
+# Generated local reports
+report/desktop.ini
+report/*.docx
+report/*.pdf
+
+# Python build and test artifacts
+.coverage
+htmlcov/
+
+# Local evaluation outputs
+evaluation/results/
+
+# Local administration script
+scripts/reset_pg_credentials.ps1
+
+# Legacy report generator
+create_report.py
+fix_main.py

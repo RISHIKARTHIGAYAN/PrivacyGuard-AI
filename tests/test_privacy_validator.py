@@ -1,4 +1,4 @@
-﻿import pytest
+import pytest
 
 from app.privacy_validator import validate_search_query
 from app.schemas import (
@@ -12,7 +12,7 @@ from app.schemas import (
 @pytest.fixture
 def context():
     return UserContext(
-        name="Rishi Karthigayan",
+        name="Alex Morgan",
         location=UserLocation(
             city="Amsterdam",
             exact_address="123 Example Street",
@@ -40,11 +40,11 @@ def test_allows_minimal_business_search(context):
 @pytest.mark.parametrize(
     "query",
     [
-        "restaurant Rishi Karthigayan",
+        "restaurant Alex Morgan",
         "restaurant 123 Example Street",
         "pharmacy 52.3676, 4.9041",
         "restaurant wheelchair user",
-        "contact rishi@example.com",
+        "contact alex@example.test",
         "call +1 202 555 0198",
     ],
 )
@@ -74,8 +74,8 @@ def test_rejects_exact_address_from_context(context):
 @pytest.mark.parametrize(
     "query",
     [
-        "restaurant Rishi",
-        "restaurant Karthigayan",
+        "restaurant Alex",
+        "restaurant Morgan",
     ],
 )
 def test_rejects_partial_name_components(query, context):

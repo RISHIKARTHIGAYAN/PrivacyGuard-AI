@@ -1,4 +1,4 @@
-﻿import pytest
+import pytest
 
 from app.answer_generator import MockAnswerModel
 from app.controller import SAFE_UNAVAILABLE_MESSAGE, handle_request
@@ -153,3 +153,75 @@ def test_model_exception_fails_closed():
     assert result.answer == SAFE_UNAVAILABLE_MESSAGE
     assert "internal model failure" not in (result.answer or "")
     assert search.call_count == 1
+
+
+@pytest.mark.parametrize(
+    "unsafe_query",
+    [
+        "restaurant Rishi Karthigayan",
+        "restaurant 123 Example Street",
+        "restaurant 52.3676, 4.9041",
+        "contact rishi@example.com",
+        "call +1 202 555 0198",
+        "restaurant wheelchair user",
+    ],
+)
+def test_unsafe_query_never_reaches_search(monkeypatch, unsafe_query):
+    import app.controller as controller_module
+
+    def unsafe_builder(raw_request, context):
+        return QueryBuildResult(
+            query=unsafe_query,
+            included_concepts=["restaurant"],
+            excluded_categories=[],
+        )
+
+    monkeypatch.setattr(
+        controller_module,
+        "build_search_query",
+        unsafe_builder,
+    )
+
+    search = SimulatedWebSearch()
+    model = MockAnswerModel()
+
+    result = handle_request(
+        "Find a restaurant near me.",
+        make_context(),
+        search,
+        model,
+    )
+
+    assert result.ok is False
+    assert result.error_code == "PRIVACY_VALIDATION_FAILED"
+    assert result.privacy_reasons
+    assert search.call_count == 0
+    assert model.call_count == 0
+
+def test_unexpected_privacy_validator_exception_fails_closed(monkeypatch):
+    import app.controller as controller_module
+
+    def broken_validator(query, context):
+        raise RuntimeError("internal validator failure")
+
+    monkeypatch.setattr(
+        controller_module,
+        "validate_search_query",
+        broken_validator,
+    )
+
+    search = SimulatedWebSearch()
+    model = MockAnswerModel()
+
+    result = handle_request(
+        "Find a vegetarian restaurant near me.",
+        make_context(),
+        search,
+        model,
+    )
+
+    assert result.ok is False
+    assert result.error_code == "PRIVACY_VALIDATION_FAILED"
+    assert result.answer == SAFE_UNAVAILABLE_MESSAGE
+    assert search.call_count == 0
+    assert model.call_count == 0

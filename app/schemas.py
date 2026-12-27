@@ -54,3 +54,16 @@ class ControllerResult(BaseModel):
     answer: str | None = None
     error_code: str | None = None
     privacy_reasons: list[str] = Field(default_factory=list)
+    security_decision: str | None = None
+    risk_level: str | None = None
+    risk_score: int | None = None
+    detection_categories: list[str] = Field(default_factory=list)
+    redaction_count: int = 0
+    output_decision: str | None = None
+    output_redaction_count: int = 0
+    minimized_query: str | None = None
+    correlation_id: str | None = None
+    policy_decision_id: str | None = None
+    policy_id: str | None = None
+    policy_version: int | None = None
+    policy_action: str | None = None
