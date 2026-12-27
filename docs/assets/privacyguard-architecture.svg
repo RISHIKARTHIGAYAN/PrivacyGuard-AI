@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" role="img" aria-label="PrivacyGuard AI v1.0.0-rc2 Enterprise AI Security and Privacy Gateway Architecture">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060A14"/>
+      <stop offset="50%" stop-color="#0A1124"/>
+      <stop offset="100%" stop-color="#070B18"/>
+    </linearGradient>
+    <radialGradient id="cyanGlow" cx="18%" cy="18%" r="42%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violetGlow" cx="82%" cy="22%" r="42%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#22D3EE"/>
+    </marker>
+    <marker id="arrowViolet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#A78BFA"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#F59E0B"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1920" height="1080" fill="url(#bgGrad)"/>
+  <rect width="1920" height="1080" fill="url(#grid)"/>
+  <rect width="1920" height="1080" fill="url(#cyanGlow)"/>
+  <rect width="1920" height="1080" fill="url(#violetGlow)"/>
+
+  <!-- Header -->
+  <g transform="translate(64, 44)">
+    <rect x="0" y="6" width="8" height="72" rx="4" fill="#22D3EE"/>
+    <text x="26" y="42" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="2.2">PRIVACYGUARD AI</text>
+    <text x="26" y="72" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="19" font-weight="500" letter-spacing="0.4">Enterprise AI Security &amp; Privacy Gateway  ·  RC2 Architecture</text>
+
+    <!-- Version pill -->
+    <rect x="1480" y="14" width="312" height="44" rx="22" fill="#0F172A" stroke="#22D3EE" stroke-width="1.2" stroke-opacity="0.7"/>
+    <text x="1636" y="42" text-anchor="middle" fill="#67E8F9" font-family="Consolas, monospace" font-size="16" font-weight="700">v1.0.0-rc2  |  MIT License</text>
+
+    <!-- Subtle legend -->
+    <g transform="translate(1060, 78)" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" fill="#CBD5E1">
+      <circle cx="0" cy="0" r="5" fill="#22D3EE"/>
+      <text x="12" y="4">Gateway / Data Flow</text>
+      <circle cx="168" cy="0" r="5" fill="#A78BFA"/>
+      <text x="180" y="4">Policy / Trust Boundary</text>
+      <circle cx="356" cy="0" r="5" fill="#F59E0B"/>
+      <text x="368" y="4">Threat / Risk Detection</text>
+      <circle cx="536" cy="0" r="5" fill="#F43F5E"/>
+      <text x="548" y="4">Fail-Closed / Block</text>
+    </g>
+  </g>
+
+  <line x1="64" y1="142" x2="1856" y2="142" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- ================= ZONE 1: APPLICATION LAYER ================= -->
+  <g transform="translate(64, 174)">
+    <rect width="290" height="516" rx="14" fill="#0B1326" fill-opacity="0.92" stroke="#22D3EE" stroke-width="1.2" stroke-opacity="0.45"/>
+    <rect x="0" y="0" width="290" height="42" rx="14" fill="#0E2038"/>
+    <rect x="0" y="28" width="290" height="14" fill="#0E2038"/>
+    <text x="145" y="27" text-anchor="middle" fill="#67E8F9" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.2">1 · APPLICATION LAYER</text>
+
+    <!-- React Dashboard -->
+    <rect x="22" y="90" width="246" height="132" rx="10" fill="#0F172A" stroke="#22D3EE" stroke-width="1.2" stroke-opacity="0.7"/>
+    <text x="145" y="128" text-anchor="middle" fill="#F1F5F9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="17" font-weight="700">React + TypeScript</text>
+    <text x="145" y="152" text-anchor="middle" fill="#F1F5F9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="17" font-weight="700">SOC Dashboard</text>
+    <text x="145" y="182" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">Vite 6 · Tailwind · Nginx</text>
+    <text x="145" y="202" text-anchor="middle" fill="#67E8F9" font-family="Consolas, monospace" font-size="12">Port :5173</text>
+
+    <!-- Apps / AI Agents -->
+    <rect x="22" y="276" width="246" height="132" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1.2"/>
+    <text x="145" y="316" text-anchor="middle" fill="#F1F5F9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="17" font-weight="700">Applications &amp;</text>
+    <text x="145" y="340" text-anchor="middle" fill="#F1F5F9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="17" font-weight="700">AI Agents</text>
+    <text x="145" y="370" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">REST / WebSocket clients</text>
+    <text x="145" y="390" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">Bearer JWT auth</text>
+
+    <text x="145" y="476" text-anchor="middle" fill="#64748B" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12">Untrusted external inputs</text>
+  </g>
+
+  <!-- Arrow Zone 1 -> Zone 2 -->
+  <line x1="354" y1="330" x2="396" y2="330" stroke="#22D3EE" stroke-width="2.4" marker-end="url(#arrowCyan)"/>
+  <line x1="354" y1="516" x2="396" y2="516" stroke="#22D3EE" stroke-width="2.4" marker-end="url(#arrowCyan)"/>
+
+  <!-- ================= ZONE 2: GATEWAY & ACCESS CONTROL ================= -->
+  <g transform="translate(402, 174)">
+    <rect width="380" height="516" rx="14" fill="#0B1326" fill-opacity="0.92" stroke="#8B5CF6" stroke-width="1.4" stroke-opacity="0.6" stroke-dasharray="7 4"/>
+    <rect x="0" y="0" width="380" height="42" rx="14" fill="#171333"/>
+    <rect x="0" y="28" width="380" height="14" fill="#171333"/>
+    <text x="190" y="27" text-anchor="middle" fill="#C4B5FD" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.2">2 · GATEWAY &amp; ACCESS CONTROL</text>
+
+    <!-- Box 2.1 -->
+    <rect x="24" y="70" width="332" height="84" rx="9" fill="#0F172A" stroke="#22D3EE" stroke-width="1.1" stroke-opacity="0.7"/>
+    <text x="190" y="103" text-anchor="middle" fill="#F1F5F9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" font-weight="700">FastAPI Gateway (:8001 → :8000)</text>
+    <text x="190" y="128" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">Security headers · X-Request-ID</text>
+
+    <line x1="190" y1="154" x2="190" y2="178" stroke="#22D3EE" stroke-width="2" marker-end="url(#arrowCyan)"/>
+
+    <!-- Box 2.2 -->
+    <rect x="24" y="182" width="332" height="84" rx="9" fill="#0F172A" stroke="#F59E0B" stroke-width="1.1" stroke-opacity="0.75"/>
+    <text x="190" y="215" text-anchor="middle" fill="#F1F5F9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" font-weight="700">Redis Distributed Rate Limiting</text>
+    <text x="190" y="240" text-anchor="middle" fill="#FCD34D" font-family="Consolas, monospace" font-size="12">Atomic Lua fixed-window · 429 / 503</text>
+
+    <line x1="190" y1="266" x2="190" y2="290" stroke="#A78BFA" stroke-width="2" marker-end="url(#arrowViolet)"/>
+
+    <!-- Box 2.3 -->
+    <rect x="24" y="294" width="332" height="84" rx="9" fill="#0F172A" stroke="#A78BFA" stroke-width="1.1" stroke-opacity="0.8"/>
+    <text x="190" y="327" text-anchor="middle" fill="#F1F5F9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" font-weight="700">JWT Auth &amp; JTI Revocation</text>
+    <text x="190" y="352" text-anchor="middle" fill="#C4B5FD" font-family="Consolas, monospace" font-size="12">HS256 · PBKDF2-SHA256 · Fail-closed 503</text>
+
+    <line x1="190" y1="378" x2="190" y2="402" stroke="#A78BFA" stroke-width="2" marker-end="url(#arrowViolet)"/>
+
+    <!-- Box 2.4 -->
+    <rect x="24" y="406" width="332" height="84" rx="9" fill="#0F172A" stroke="#A78BFA" stroke-width="1.1" stroke-opacity="0.8"/>
+    <text x="190" y="439" text-anchor="middle" fill="#F1F5F9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" font-weight="700">Six-Role RBAC Enforcement</text>
+    <text x="190" y="464" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="10.2">super_admin · tenant_admin · analyst · op · audit · viewer</text>
+  </g>
+
+  <!-- Arrow Zone 2 -> Zone 3 -->
+  <line x1="782" y1="432" x2="824" y2="432" stroke="#22D3EE" stroke-width="2.4" marker-end="url(#arrowCyan)"/>
+
+  <!-- ================= ZONE 3: AI SECURITY PIPELINE ================= -->
+  <g transform="translate(830, 174)">
+    <rect width="450" height="516" rx="14" fill="#0B1326" fill-opacity="0.92" stroke="#F59E0B" stroke-width="1.3" stroke-opacity="0.55"/>
+    <rect x="0" y="0" width="450" height="42" rx="14" fill="#2A1D0D"/>
+    <rect x="0" y="28" width="450" height="14" fill="#2A1D0D"/>
+    <text x="225" y="27" text-anchor="middle" fill="#FCD34D" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.2">3 · AI SECURITY PIPELINE</text>
+
+    <!-- 3.1 -->
+    <rect x="28" y="64" width="394" height="66" rx="9" fill="#0F172A" stroke="#22D3EE" stroke-width="1.1" stroke-opacity="0.7"/>
+    <text x="225" y="92" text-anchor="middle" fill="#F1F5F9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15.5" font-weight="700">Input Normalization</text>
+    <text x="225" y="114" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">Unicode NFKC · zero-width stripping</text>
+
+    <line x1="225" y1="130" x2="225" y2="150" stroke="#22D3EE" stroke-width="2" marker-end="url(#arrowCyan)"/>
+
+    <!-- 3.2 -->
+    <rect x="28" y="152" width="394" height="66" rx="9" fill="#0F172A" stroke="#F59E0B" stroke-width="1.1" stroke-opacity="0.75"/>
+    <text x="225" y="180" text-anchor="middle" fill="#F1F5F9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15.5" font-weight="700">PII / DLP Detection &amp; Redaction</text>
+    <text x="225" y="202" text-anchor="middle" fill="#FCD34D" font-family="Consolas, monospace" font-size="12">Email · Phone · PAN · UPI · Keys · DB URIs</text>
+
+    <line x1="225" y1="218" x2="225" y2="238" stroke="#F59E0B" stroke-width="2" marker-end="url(#arrowAmber)"/>
+
+    <!-- 3.3 -->
+    <rect x="28" y="240" width="394" height="66" rx="9" fill="#0F172A" stroke="#F43F5E" stroke-width="1.1" stroke-opacity="0.75"/>
+    <text x="225" y="268" text-anchor="middle" fill="#F1F5F9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15.5" font-weight="700">Prompt-Injection Detection</text>
+    <text x="225" y="290" text-anchor="middle" fill="#FDA4AF" font-family="Consolas, monospace" font-size="12">Heuristic detection · untrusted isolation</text>
+
+    <line x1="225" y1="306" x2="225" y2="326" stroke="#A78BFA" stroke-width="2" marker-end="url(#arrowViolet)"/>
+
+    <!-- 3.4 -->
+    <rect x="28" y="328" width="394" height="66" rx="9" fill="#0F172A" stroke="#A78BFA" stroke-width="1.1" stroke-opacity="0.8"/>
+    <text x="225" y="356" text-anchor="middle" fill="#F1F5F9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15.5" font-weight="700">Risk Scoring &amp; Policy Evaluation</text>
+    <text x="225" y="378" text-anchor="middle" fill="#C4B5FD" font-family="Consolas, monospace" font-size="12">Allow · Redact · Block · Require Approval</text>
+
+    <line x1="225" y1="394" x2="225" y2="414" stroke="#F59E0B" stroke-width="2" marker-end="url(#arrowAmber)"/>
+
+    <!-- 3.5 -->
+    <rect x="28" y="416" width="394" height="66" rx="9" fill="#0F172A" stroke="#F43F5E" stroke-width="1.1" stroke-opacity="0.75"/>
+    <text x="225" y="444" text-anchor="middle" fill="#F1F5F9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15.5" font-weight="700">Output Inspection</text>
+    <text x="225" y="466" text-anchor="middle" fill="#FDA4AF" font-family="Consolas, monospace" font-size="12">Post-response check · fail-closed blocking</text>
+
+    <text x="225" y="502" text-anchor="middle" fill="#64748B" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5">Heuristic rules reduce risk — not universal prevention</text>
+  </g>
+
+  <!-- Conditional Arrows Zone 3 -> Zone 4 -->
+  <path d="M 1280 330 L 1326 330" fill="none" stroke="#22D3EE" stroke-width="2.4" marker-end="url(#arrowCyan)"/>
+  <path d="M 1280 546 L 1326 546" fill="none" stroke="#A78BFA" stroke-width="2.4" stroke-dasharray="6 4" marker-end="url(#arrowViolet)"/>
+
+  <!-- ================= ZONE 4: EXECUTION LAYER ================= -->
+  <g transform="translate(1332, 174)">
+    <rect width="524" height="516" rx="14" fill="#0B1326" fill-opacity="0.92" stroke="#22D3EE" stroke-width="1.2" stroke-opacity="0.45"/>
+    <rect x="0" y="0" width="524" height="42" rx="14" fill="#0E2038"/>
+    <rect x="0" y="28" width="524" height="14" fill="#0E2038"/>
+    <text x="262" y="27" text-anchor="middle" fill="#67E8F9" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.2">4 · EXECUTION LAYER (CONDITIONAL PATHS)</text>
+
+    <!-- LLM Path -->
+    <rect x="26" y="74" width="472" height="168" rx="10" fill="#0F172A" stroke="#22D3EE" stroke-width="1.2" stroke-opacity="0.75"/>
+    <text x="46" y="106" fill="#67E8F9" font-family="Consolas, monospace" font-size="12" font-weight="700">PATH A · LLM GATEWAY</text>
+    <text x="262" y="140" text-anchor="middle" fill="#F1F5F9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="700">LLM Provider Abstraction</text>
+    <rect x="66" y="164" width="180" height="52" rx="8" fill="#132238" stroke="#22D3EE" stroke-width="1" stroke-opacity="0.6"/>
+    <text x="156" y="196" text-anchor="middle" fill="#E2E8F0" font-family="Consolas, monospace" font-size="14" font-weight="700">Mock (offline)</text>
+    <rect x="278" y="164" width="180" height="52" rx="8" fill="#132238" stroke="#22D3EE" stroke-width="1" stroke-opacity="0.6"/>
+    <text x="368" y="196" text-anchor="middle" fill="#E2E8F0" font-family="Consolas, monospace" font-size="14" font-weight="700">Groq integration</text>
+
+    <!-- Agent Firewall Path -->
+    <rect x="26" y="274" width="472" height="206" rx="10" fill="#0F172A" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.8"/>
+    <text x="46" y="306" fill="#C4B5FD" font-family="Consolas, monospace" font-size="12" font-weight="700">PATH B · AGENT TOOL EXECUTION (WHEN INVOKED)</text>
+    <text x="262" y="340" text-anchor="middle" fill="#F1F5F9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="700">Agent Tool Firewall</text>
+    <rect x="50" y="362" width="204" height="52" rx="8" fill="#1D1736" stroke="#A78BFA" stroke-width="1" stroke-opacity="0.7"/>
+    <text x="152" y="394" text-anchor="middle" fill="#E2E8F0" font-family="Consolas, monospace" font-size="12.5" font-weight="700">Pydantic tool validation</text>
+    <rect x="270" y="362" width="204" height="52" rx="8" fill="#1D1736" stroke="#A78BFA" stroke-width="1" stroke-opacity="0.7"/>
+    <text x="372" y="394" text-anchor="middle" fill="#E2E8F0" font-family="Consolas, monospace" font-size="12.5" font-weight="700">Human approval workflow</text>
+    <text x="262" y="450" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="11.5">7 allowlisted support tools · segregation of duties · sandbox DB</text>
+  </g>
+
+  <!-- Vertical connectors to Data Layer -->
+  <line x1="592" y1="690" x2="592" y2="736" stroke="#A78BFA" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#arrowViolet)"/>
+  <line x1="1055" y1="690" x2="1055" y2="736" stroke="#A78BFA" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#arrowViolet)"/>
+  <line x1="1594" y1="690" x2="1594" y2="736" stroke="#22D3EE" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#arrowCyan)"/>
+
+  <!-- ================= ZONE 5: DATA & INFRASTRUCTURE ================= -->
+  <g transform="translate(64, 742)">
+    <rect width="1792" height="232" rx="14" fill="#0B1326" fill-opacity="0.95" stroke="#334155" stroke-width="1.3"/>
+    <rect x="0" y="0" width="1792" height="40" rx="14" fill="#111C35"/>
+    <rect x="0" y="26" width="1792" height="14" fill="#111C35"/>
+    <text x="896" y="26" text-anchor="middle" fill="#E2E8F0" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.4">5 · DATA &amp; INFRASTRUCTURE (PRIVATE DOCKER NETWORK — NO PUBLIC PORTS)</text>
+
+    <!-- PostgreSQL 16 -->
+    <rect x="34" y="60" width="844" height="148" rx="10" fill="#0F172A" stroke="#8B5CF6" stroke-width="1.3" stroke-opacity="0.75"/>
+    <text x="64" y="96" fill="#C4B5FD" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="21" font-weight="800">PostgreSQL 16</text>
+    <text x="240" y="95" fill="#94A3B8" font-family="Consolas, monospace" font-size="13">· Tenant Isolation &amp; Persistent Audit Data</text>
+    <line x1="64" y1="112" x2="848" y2="112" stroke="#1E293B" stroke-width="1"/>
+    <text x="64" y="142" fill="#E2E8F0" font-family="Consolas, monospace" font-size="13.5">• 19 FORCE-RLS tenant tables  (tenant_id = current_setting('app.tenant_id', true))</text>
+    <text x="64" y="169" fill="#E2E8F0" font-family="Consolas, monospace" font-size="13.5">• Restricted runtime role: privacyguard_app  (NOSUPERUSER, NOBYPASSRLS)</text>
+    <text x="64" y="196" fill="#94A3B8" font-family="Consolas, monospace" font-size="12.5">• Pre-auth lookup: auth_lookup_user_by_email() owned by privacyguard_auth_lookup</text>
+
+    <!-- Redis 7 -->
+    <rect x="914" y="60" width="844" height="148" rx="10" fill="#0F172A" stroke="#22D3EE" stroke-width="1.3" stroke-opacity="0.75"/>
+    <text x="944" y="96" fill="#67E8F9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="21" font-weight="800">Redis 7</text>
+    <text x="1044" y="95" fill="#94A3B8" font-family="Consolas, monospace" font-size="13">· Ephemeral Security State &amp; Coordination</text>
+    <line x1="944" y1="112" x2="1728" y2="112" stroke="#1E293B" stroke-width="1"/>
+    <text x="944" y="142" fill="#E2E8F0" font-family="Consolas, monospace" font-size="13.5">• Distributed rate-limit counters  (atomic Lua fixed-window, TTL-bounded)</text>
+    <text x="944" y="169" fill="#E2E8F0" font-family="Consolas, monospace" font-size="13.5">• Hashed JWT revocation identifiers  (SHA-256 of jti — raw JWTs never stored)</text>
+    <text x="944" y="196" fill="#94A3B8" font-family="Consolas, monospace" font-size="12.5">• Fail-closed outage behavior  (HTTP 503 on rate-limit / revocation store outage)</text>
+  </g>
+
+  <!-- Footer -->
+  <line x1="64" y1="1008" x2="1856" y2="1008" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="64" y="1042" fill="#94A3B8" font-family="Consolas, monospace" font-size="14">239 backend tests passed  |  5 skipped  |  PostgreSQL RLS and Redis host verification passed</text>
+  <text x="1856" y="1042" text-anchor="end" fill="#67E8F9" font-family="Consolas, monospace" font-size="14">github.com/RISHIKARTHIGAYAN/PrivacyGuard-AI</text>
+</svg>
